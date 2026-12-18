@@ -1,0 +1,17 @@
+{
+  "name": "sec-llm-prompt-injection-defense",
+  "displayName": "Defending AI Agents and RAG Pipelines Against Prompt Injection (Bảo vệ AI Agent và RAG trước tấn công Prompt Injection)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-llm-prompt-injection-defense",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Defending AI Agents and RAG Pipelines Against Prompt Injection | Bảo vệ AI Agent và RAG trước tấn công Prompt Injection - Xây dựng phòng thủ nhiều lớp cho ứng dụng LLM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-llm-prompt-injection-defense (Bảo vệ AI Agent và RAG trước tấn công Prompt Injection) to my current task",
+    "Validate inputs and checklist for sec-llm-prompt-injection-defense"
+  ]
+}
